@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>CiteMint</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <div class="app" style="width:400px">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon"><strong style="font-family:Georgia,serif">“”</strong></div>
+        <div><h1>CiteMint</h1><span class="sub">Instant Academic Citations</span></div>
+      </div>
+      <div class="row" style="gap:5px">
+        <button class="btn btn-ghost" id="reextractBtn" type="button" title="Reset & re-extract from page" style="padding:4px 8px;font-size:11px">Re-extract</button>
+        <span class="pill accent" id="inTextPill" style="cursor:pointer" title="Click to copy in-text citation">(Author, n.d.)</span>
+      </div>
+    </header>
+
+    <div class="segmented" id="styleGroup">
+      <button type="button" class="seg-btn active" data-st="apa">APA 7</button>
+      <button type="button" class="seg-btn" data-st="mla">MLA 9</button>
+      <button type="button" class="seg-btn" data-st="chi">Chicago</button>
+      <button type="button" class="seg-btn" data-st="harv">Harvard</button>
+      <button type="button" class="seg-btn" data-st="bib">BibTeX</button>
+    </div>
+
+    <section class="card col">
+      <div class="cite-box" id="citeOut">Extracting metadata...</div>
+      <div class="row">
+        <button type="button" class="btn btn-primary" id="copyBtn" style="flex:1">Copy Formatted</button>
+        <button type="button" class="btn" id="saveBtn">+ Basket</button>
+      </div>
+      <div class="row">
+        <input class="input" id="fAuthor" placeholder="Authors (separate with ; e.g. Jane Doe; John Smith)">
+        <input class="input" id="fYear" placeholder="Year / YYYY-MM-DD" style="width:110px">
+      </div>
+      <input class="input" id="fTitle" placeholder="Article / Page Title">
+      <div class="row">
+        <input class="input" id="fSite" placeholder="Site / Journal Name">
+        <input class="input" id="fDoi" placeholder="DOI (optional, e.g. 10.1000/xyz)" style="width:165px">
+      </div>
+    </section>
+
+    <section class="card col">
+      <div class="row-wrap" style="justify-content:space-between;align-items:center">
+        <span class="section-label" style="margin:0">Bibliography (<span id="basketCount">0</span>)</span>
+        <div class="row" style="gap:5px">
+          <button type="button" class="btn" id="copyAllBtn" style="padding:3px 9px;font-size:11px">Copy All (Style)</button>
+          <button type="button" class="btn" id="dlBibBtn" style="padding:3px 9px;font-size:11px">.bib</button>
+          <button type="button" class="btn" id="clearBasketBtn" style="padding:3px 9px;font-size:11px">Clear</button>
+        </div>
+      </div>
+      <div class="card row" id="basketConfirmBar" hidden style="padding:7px 10px;border-color:#FCA5A5;background:rgba(254,226,226,0.3);">
+        <span style="font-size:11.5px;font-weight:600">Clear saved bibliography?</span>
+        <div class="row" style="gap:5px">
+          <button type="button" class="btn" id="basketCancelBtn" style="padding:3px 8px;font-size:11px">Cancel</button>
+          <button type="button" class="btn btn-primary" id="basketOkBtn" style="padding:3px 8px;font-size:11px;background:#DC2626;border-color:#DC2626">Confirm</button>
+        </div>
+      </div>
+      <div class="list" id="basketList"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

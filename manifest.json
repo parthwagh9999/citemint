@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "CiteMint \u2014 One-Click Citation Builder",
+  "version": "1.0.0",
+  "description": "Generate APA, MLA, Chicago, Harvard, and BibTeX citations with true italics copy and local bibliography baskets.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "clipboardWrite"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "CiteMint"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
