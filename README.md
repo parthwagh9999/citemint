@@ -6,6 +6,16 @@
 
 ![CiteMint Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Auto-Extracted Citation Metadata | 2. 5 Output Formats (BibTeX) |
+| :---: | :---: |
+| ![1. Auto-Extracted Citation Metadata](docs/01-overview.png)<br>_Parses JSON-LD & Highwire citation tags into formatted references._ | ![2. 5 Output Formats (BibTeX)](docs/02-action.png)<br>_Instant switching across APA 7, MLA 9, Chicago, Harvard, and BibTeX._ |
+
+| 3. Bibliography Basket | 4. Export .bib & Manage Items |
+| :---: | :---: |
+| ![3. Bibliography Basket](docs/03-controls.png)<br>_Accumulate multi-source citations and toggle in-text formats._ | ![4. Export .bib & Manage Items](docs/04-result.png)<br>_Download ready-to-compile .bib files or remove entries cleanly._ |
+
 ## Overview
 Generate APA, MLA, Chicago, Harvard, and BibTeX citations with true italics copy and local bibliography baskets. Built using `Toolbar Action Popup` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -50,6 +60,10 @@ README.md
 manifest.json
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
